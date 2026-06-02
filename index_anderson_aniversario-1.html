@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Aniversário, Anderson</title>
+<style>
+body{
+margin:0;font-family:Segoe UI,sans-serif;
+background:linear-gradient(135deg,#0b4ea2,#ffffff,#c0c0c0);
+color:#fff;text-align:center;
+}
+section{padding:60px 20px;}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;}
+.card{
+max-width:900px;margin:auto;background:rgba(255,255,255,.15);
+padding:25px;border-radius:20px;backdrop-filter:blur(8px);
+}
+h1{font-size:3rem}
+.timeline{text-align:left;max-width:800px;margin:auto}
+.photo{
+height:220px;border:2px dashed white;border-radius:15px;
+display:flex;align-items:center;justify-content:center;margin:15px;
+}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;}
+#contador{font-size:2rem;font-weight:bold}
+button{padding:12px 24px;border:none;border-radius:30px;font-weight:bold}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<h1>🎉 Feliz Aniversário, Anderson! 🎉</h1>
+<p>Uma pequena homenagem para alguém muito especial.</p>
+<button onclick="document.getElementById('amizade').scrollIntoView({behavior:'smooth'})">Começar 💙</button>
+</section>
+
+<section id="amizade">
+<div class="card">
+<h2>⏳ Nossa amizade</h2>
+<p>Desde 30/11/2024</p>
+<div id="contador"></div>
+</div>
+</section>
+
+<section>
+<div class="card timeline">
+<h2>📖 Nossa História</h2>
+<p>💙 2023 — Eu te conheci.</p>
+<p>💙 30/11/2024 — Nossa primeira conversa.</p>
+<p>💙 2025 — Nossa amizade cresceu.</p>
+<p>💙 2026 — Hoje celebramos sua vida.</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>📸 Nossos Momentos</h2>
+<div class="grid">
+<div class="photo">Adicionar foto 1</div>
+<div class="photo">Adicionar foto 2</div>
+<div class="photo">Adicionar foto 3</div>
+<div class="photo">Adicionar foto 4</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>💌 Para você, Anderson</h2>
+<p>
+Embora eu já te conhecesse desde 2023, foi em 30 de novembro de 2024 que começamos a conversar.
+Desde então, pude conhecer uma pessoa incrível, alguém cuja amizade se tornou muito importante para mim.
+<br><br>
+Hoje agradeço a Deus pela sua vida, pelas conversas, pelas risadas e pelos momentos compartilhados.
+Que Ele continue guiando seus passos, fortalecendo sua fé e realizando os sonhos que colocou em seu coração.
+<br><br>
+Feliz aniversário! Que este novo ciclo seja cheio de bênçãos, saúde, paz e felicidade. 💙
+</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>🎵 Música Especial</h2>
+<p>A Hora é Agora</p>
+<p>Adicione aqui o link ou vídeo da música.</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>✝️ Versículo</h2>
+<p>"Em todo tempo ama o amigo, e na angústia nasce o irmão."</p>
+<p>Provérbios 17:17</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>💙 Obrigado por fazer parte da minha história</h2>
+<p>Que Deus continue cuidando da sua vida. Feliz aniversário, Anderson!</p>
+</div>
+</section>
+
+<script>
+const inicio = new Date("2024-11-30T00:00:00");
+function atualizar(){
+ const agora = new Date();
+ let diff = agora - inicio;
+ let dias = Math.floor(diff/(1000*60*60*24));
+ let anos = Math.floor(dias/365);
+ let meses = Math.floor((dias%365)/30);
+ let resto = (dias%365)%30;
+ document.getElementById("contador").innerHTML =
+ anos+" anos, "+meses+" meses e "+resto+" dias";
+}
+atualizar();
+setInterval(atualizar,60000);
+</script>
+
+</body>
+</html>
